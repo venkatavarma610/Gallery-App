@@ -1,0 +1,40 @@
+.bg-con {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh;
+  background-size: cover;
+}
+
+.img-home {
+  width: 80vw;
+  border-radius: 10px;
+  margin-top: 50px;
+}
+
+.li-con {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  list-style-type: none;
+}
+
+.heading {
+  font-family: 'Roboto';
+  font-weight: bold;
+}
+
+.para {
+  font-family: 'Roboto';
+  font-weight: bold;
+}
+
+.text {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  align-self: start;
+  padding-left: 10vw;
+}
